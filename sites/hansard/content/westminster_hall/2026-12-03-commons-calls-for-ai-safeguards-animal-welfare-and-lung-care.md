@@ -1,0 +1,32 @@
++++
+date = "2026-12-03"
+draft = false
+title = "Commons Calls for AI Safeguards, Animal Welfare and Lung Care"
+tags = [
+    "ai",
+    "regulation",
+    "animalwelfare",
+    "healthcare",
+    "patientsafety",
+]
+atUri = "at://did:web:orderly.bot/site.standard.document/3n3vgirjiss23"
++++
+
+## High-Level Summary
+The sitting began with Alex Sobel’s statement on the Joint Committee on Human Rights’ report on human rights and the regulation of artificial intelligence. He called for an AI Bill, a statutory basis for the AI Security Institute and a separate regulator, while discussing the Government’s proposed guardrails; Jim Shannon asked about preserving the value of personal testimony alongside AI. Backbench Business debates then considered breeding dogs and cats with exaggerated features, and pulmonary fibrosis and interstitial lung disease. The Minister said that a consultation on dog and cat breeding standards would be published in early 2027, while the Minister in the respiratory debate outlined ongoing work but could not give a date for publishing the updated adult interstitial lung disease service specification; both motions were agreed to.
+
+## Detailed Summary
+### Human Rights and the Regulation of AI
+Paula Barker opened a Select Committee statement on the Joint Committee on Human Rights’ second special report, HC844, with Alex Sobel speaking on the Committee’s behalf. Sobel said that general-purpose AI systems are difficult to understand and predict, and identified recursive self-improvement as the point at which humans could be removed from the development process: “the full automation of AI development with no humans in the loop”. He said that Governments and regulators risk being left behind, citing the AI Security Institute’s warning that “AI capabilities could advance faster than the ability to oversee and control them”.
+
+Sobel called for a timetable for ratifying the Council of Europe framework convention, an AI Bill, progress on sovereign AI, international co-ordination through the G20 presidency, statutory powers for the AI Security Institute and a separate dedicated AI regulator. He welcomed the Government’s proposed guardrails of control, transparency, independent verification and AI for good, but argued that research and voluntary engagement by developers did not provide regulatory powers or enforcement. He also referred to the Minister’s assurance that “nothing is off the table” if existing protections prove inadequate. Jim Shannon asked whether personal interactions and testimony would remain important alongside AI; Sobel replied that “The retention of our humanity is now at risk”. The transcript records the statement and questions followed by a suspension, but no further decision or timetable.
+
+### Breeding of Dogs and Cats with Exaggerated Features
+Ruth Jones moved the motion on breeding dogs and cats with exaggerated features. She and Members including Johanna Baxter, Jim Shannon, Melanie Onn, Adrian Ramsay, Christopher Vince, Danny Chambers and Neil Hudson discussed the welfare effects of flat faces, short legs, skin folds, sloped backs and other traits, including breathing difficulties, skeletal and spinal problems, pain, assisted reproduction and pressure on rescue services. Jones said that “the health and long-term welfare of animals must come first”. Danny Chambers described the difficulty some brachycephalic dogs have breathing when waking from anaesthesia, while other Members highlighted online demand, advertising and the normalisation of unhealthy traits.
+
+Members also distinguished responsible breeding from breeding for appearance. Melanie Onn described health checks and continued contact with owners after breeding her golden retriever, while Neil Hudson said that the solution was not necessarily to ban breeds but to reduce extreme traits through action by breeders, owners, businesses, importers, welfare organisations and vets. The Minister, Stephen Morgan, outlined existing English licensing requirements and guidance, including that dogs should not be bred where this would cause welfare problems. He said that a DEFRA consultation on implementation choices under the UK-EU sanitary and phytosanitary agreement would cover dogs and cats and measures to improve breeding standards, and that “The consultation will be published in early 2027”. Ruth Jones called for a short consultation and a clear implementation timetable. The question was put and agreed to; the transcript does not record a division: “That this House has considered the matter of the breeding of dogs and cats with exaggerated features”.
+
+### Pulmonary Fibrosis and Interstitial Lung Disease Awareness
+Jim Shannon moved a debate on pulmonary fibrosis and interstitial lung disease, focusing on delayed or incorrect diagnosis, unequal access to specialist services, treatment, rehabilitation, palliative care and research. Members including Julie Minns, Rachael Maskell, Sarah Gibson, Lee Pitcher, Liz Twist, Helen Morgan and Damian Hinds discussed occupational exposure, rural and deprivation-related inequalities, personal experience, multidisciplinary teams and support closer to home. Shannon asked NHS England to publish the updated adult interstitial lung disease service specification, support implementation of the OneVoiceILD pathway and consider a respiratory modern service framework. He also quoted a person living with pulmonary fibrosis who said: “No one should feel lost in the system.”
+
+The Minister, Karin Smyth, said that the Government were expanding community diagnostic capacity, strengthening links between local respiratory services and specialist interstitial lung disease centres and reviewing rehabilitation provision. She said NHS England was refreshing the service specification with patients, charities and OneVoiceILD, including consideration of psychological support, but stated: “I am afraid that I cannot give a date yet.” In response to a further question, she said that accountability through integrated care boards and the Health Bill would be stronger, and she committed to obtaining information for Rachael Maskell on the use of artificial intelligence in diagnosis. She also said that the National Institute for Health and Care Excellence’s final recommendation on nerandomilast was expected early the following year. The question was put and agreed to; the transcript does not record a division: “That this House has considered pulmonary fibrosis and interstitial lung awareness.”
