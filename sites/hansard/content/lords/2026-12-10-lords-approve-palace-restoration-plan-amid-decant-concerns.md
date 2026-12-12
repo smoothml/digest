@@ -1,0 +1,52 @@
++++
+date = "2026-12-10"
+draft = false
+title = "Lords Approve Palace Restoration Plan Amid Decant Concerns"
+tags = [
+    "parliament",
+    "housing",
+    "energy",
+    "pensions",
+    "immigration",
+]
+atUri = "at://did:web:orderly.bot/site.standard.document/3n4gzlqdmz62a"
++++
+
+## High-Level Summary
+The House of Lords began with the introduction of the Lord Bishop of Ely and considered Oral Questions on civil service expertise for UK-EU relations, veterinary professionals and the Earned Settlement route, collective pension arrangements, and electricity-supply resilience. The main debate concerned Restoration and Renewal of the Palace of Westminster, with Members addressing scope, cost, governance, safety and possible decant arrangements. Lord True’s amendment was rejected by 124 votes to 205, while the Earl of Kinnoull’s amendment was agreed by 196 votes to 115; the main Motion was then agreed as amended. The Housing (Tenancy Deposit Schemes) Order 2026 was subsequently approved after Lord Jamieson withdrew his regret amendment, and the House adjourned at 6.20 pm.
+
+## Detailed Summary
+### Introduction: The Lord Bishop of Ely
+Sara Elizabeth, Lord Bishop of Ely, was introduced, took the oath, was supported by the Bishop of Norwich and the Bishop of Leicester, and signed an undertaking to abide by the Code of Conduct. The transcript records that she “was introduced and took the oath”. No further decision or next step was recorded.
+
+### UK-EU relationship: civil service expertise
+Lord Wallace of Saltaire asked what steps were being taken to ensure that the Civil Service had the technical, negotiating and language skills needed to develop and sustain a closer relationship with the European Union and its member states. Baroness Antrobus said that the Foreign, Commonwealth and Development Office (FCDO) provided learning across government, particularly for the 15 departments most regularly involved in the relevant priorities, and that training was reviewed as engagement evolved: “Training is continuously reviewed to ensure that it meets urgent needs”. She also said that 23 departments had used FCDO language contracts.
+
+Members discussed school language teaching, diplomatic recruitment, FCDO staffing, and the wider range of technical and policy skills required across government. Baroness Antrobus cited improved Civil Service qualifications in Russian and Mandarin, said that more than 80% of staff in FCDO “speaker slots” had a valid examination pass in their target language, and said that the Europe network had largely been protected from cuts. No formal decision was taken; the Minister said that training and engagement would continue to be reviewed.
+
+### Earned Settlement route: veterinary professionals
+Baroness Bakewell of Hardington Mandeville asked whether veterinary professionals would be included among occupations eligible for the Earned Settlement route; Baroness Kitching of Penistone asked the question on her behalf. Lord Collins of Highbury said that the five-year public service pathway was intended for health and education roles subject to national pay scales, rather than every occupation providing valuable public services: “It is specifically designed for health and education roles subject to national pay scales”.
+
+Baroness Kitching and other Members argued that veterinary professionals were important to food safety, food security and animal welfare, and raised workforce shortages, the departure of EU vets and the possible effect of the earnings threshold on part-time workers. Lord Collins said that veterinary professionals could qualify for settlement after five years if they met the higher earnings threshold; those who did not meet it could use the standard 10-year pathway. He also said that combined earnings could be taken into account and that the Government would continue to engage with affected sectors. No change to the eligibility rules was announced.
+
+### Pension schemes: collective arrangements
+Baroness Altmann asked what protections would prevent pension scheme members from being defaulted into unsuitable collective arrangements. Baroness Sherlock said that schemes would have to design default pensions around members’ needs and that the Government were consulting on flexibility in default design, member consent, communications and a minimum 30-day cooling-off period. For retirement collective pensions, schemes might also offer a transfer to drawdown within the first 12 months of joining. She emphasised that “Nobody will be required to take a default pension”.
+
+The discussion covered primary legislation, risk warnings, irreversible benefits, health and household circumstances, Pension Wise guidance, death benefits and the tax-free lump sum. Baroness Sherlock said that the arrangements had been introduced through primary legislation and that draft regulations would be subject to further consultation. She also said that communications would explain that benefits could rise or fall according to scheme experience and that, under the current proposals, members would be offered a Pension Wise appointment after receiving information about their default pension and before accessing benefits. No final regulations were agreed during the exchange.
+
+### National Energy System Operator: electricity supply
+Viscount Stansgate asked what assessment the Government had made of the National Energy System Operator’s (NESO’s) capacity to ensure resilience in electricity supply. Baroness Curran said that NESO had provided additional assurance that the system could be operated securely during the winter, including under tight margins, and that the Government were awaiting an Ofgem-led technical review. In response to concerns about electricity margin notices and cyber-attacks, she said that there had been no disruption to customer supplies and that all the notices had been cancelled. She referred to the energy digitalisation framework and the energy-sector cyber-security strategy.
+
+Members raised nuclear power, transmission capacity, interconnectors, gas back-up and grid underinvestment. Baroness Curran described nuclear power and transmission as priorities, said that interconnectors supported resilience and affordability, and said that the Government were launching a major programme to expand the grid and aimed to halve the time required to build new transmission infrastructure. She did not give a date for the deployment of small modular reactors, but said that developing nuclear capacity was an “absolute priority”. The technical review remained outstanding.
+
+### Restoration and Renewal of the Palace of Westminster
+Baroness Smith of Basildon moved a Motion supporting phase-one Restoration and Renewal (R&R) works, with a maximum cap of £3 billion. The Motion narrowed the options for further development to enhanced maintenance and improvement plus (EMI+) and full decant, requested updated costs from the Client Board by 2029, provided for a final decision by both Houses no later than the middle of 2030, and called for stronger governance and an annual oversight debate. Baroness Smith argued that delay increased safety and financial risks, citing the estimate that each year of delay added £320 million to £420 million to the overall cost. Supporters said that the Palace’s essential systems required substantial work and that phase one would maintain progress. Lord Roe of West Wickham said that, in a serious fire, the building was “on the absolute margins of getting people out”.
+
+Opponents, including Lord True, Baroness Neville-Rolfe, Lord Frost and others, argued that the proposals were over-scoped, insufficiently detailed and likely to commit the House to lengthy decant arrangements and substantial expenditure before the final option had been selected. Lord True’s amendment would have required a separate Lords vote before a Lords decant, prevented investment in or leasing of the QEII Centre before that vote, and resumed work on the EMI option. The Earl of Kinnoull supported proceeding but sought simpler governance, lower costs and a shorter decant, describing the existing structure as “a mesh of confusion”. Baroness Smith said that the Houses would vote before a full decant but confirmed that preparatory work on the QEII Centre would proceed beforehand: “We would not proceed with a full decant unless the Houses agreed”.
+
+Lord True’s amendment was rejected by 124 votes to 205. The Earl of Kinnoull’s amendment, which regretted the complexity of the governance structure, the scope beyond statutory and safety requirements, and the length of the Lords’ decant, was agreed by 196 votes to 115. The main Motion was then agreed as amended. The Client Board is expected to report on proposed governance arrangements within six months, provide updated costs by 2029, and enable a final decision by both Houses no later than the middle of 2030.
+
+### Housing (Tenancy Deposit Schemes) Order 2026
+Baroness Taylor of Stevenage moved approval of the Order, which enables the Secretary of State for Housing, Communities and Local Government to receive part of the interest accrued on deposits held in custodial tenancy deposit schemes. She said that the power would concern interest after scheme costs and reasonable returns had been allowed for, while deposit protection and dispute resolution would remain free. The Order provides that “the Secretary of State for Housing, Communities and Local Government [may] receive part of the interest accrued”. She also said that the Secretary of State would publish the amount received, the programmes funded and relevant performance metrics.
+
+Lord Jamieson’s regret amendment argued that the Government should not receive the interest and that the payment mechanism and spending purposes remained unclear. He described the proposal as “an expropriation” and questioned whether additional administration could absorb the surplus. Baroness Thornhill did not support the amendment but sought transparency and suggested that any genuine surplus should benefit tenants, including through improved deposit portability and support for people unable to raise deposits. Baroness Taylor said that the Order was enabling rather than mandatory, that arrangements would depend on future commercial negotiations and Treasury consent, and that the department had not yet determined the amount due to the Secretary of State. Lord Jamieson withdrew his regret amendment and the Motion was agreed. The House adjourned at 6.20 pm.

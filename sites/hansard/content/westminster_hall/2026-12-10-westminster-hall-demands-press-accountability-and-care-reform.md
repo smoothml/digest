@@ -1,0 +1,25 @@
++++
+date = "2026-12-10"
+draft = false
+title = "Westminster Hall Demands Press Accountability and Care Reform"
+tags = [
+    "regulation",
+    "disability",
+    "children",
+]
+atUri = "at://did:web:orderly.bot/site.standard.document/3n4gzlqbclc27"
++++
+
+## High-Level Summary
+Two Backbench Business debates took place in Westminster Hall. The first considered independent press regulation, including press intrusion, the role and performance of the Independent Press Standards Organisation (IPSO), misinformation online and the balance between press freedom and accountability; the Minister said the Government had no plans to reopen Leveson but was considering what action might be possible. The second examined disabled children’s social care, including respite provision, inconsistent eligibility, workforce capacity, transitions between services and child trust funds. The Minister said the Government’s response to the Law Commission would be published “very early in the new year” and committed to dedicated statutory guidance; both motions were agreed.
+
+## Detailed Summary
+### Independent press regulation
+Josh Newbury (Cannock Chase), who secured the debate, argued that press intrusion, phone hacking and inadequate redress remain concerns, while stressing that reform should protect legitimate journalism and press freedom. He referred to cases involving Paul Dadge, Tulisa Contostavlos, Caroline Flack’s family and others, and questioned IPSO’s independence, powers and performance. He called for a regulator independent of publishers and political interference, with powers to investigate serious failures and require effective remedies, stating: “Corrections and apologies must be timely and as prominent as the breach”. Anna Sabine supported action based on the Leveson framework and called for a regulator with “real power to investigate and issue fines”. Christopher Vince also questioned IPSO’s handling of complaints and raised concerns about misinformation on social media.
+
+John Cooper, drawing on his experience as a journalist, supported high standards but warned against political or state influence over the press. He questioned a proposed system for giving prominence to “trusted news sources”, quoting the News Media Association’s warning that those controlling the status could “pick winners and losers”. Minister Ian Murray said the Government wanted a free, plural and responsible media, recognised the concerns of victims and acknowledged that public confidence in the current system was lacking. He said the Government had “no plans to open up Leveson”, because the media environment had changed, but said it was considering what action could be taken and that “we cannot let the perfect get in the way of the possible”. No legislation or specific timetable was announced. The question was agreed to and the sitting was suspended: “That this House has considered the matter of independent press regulation”.
+
+### Disabled children’s social care
+Samantha Niblett (South Derbyshire) led a debate on families’ difficulties in obtaining assessments, respite and coordinated support. Members discussed lengthy complaints processes, differences between local areas, workforce shortages, assessments conducted through a safeguarding rather than a support lens, and disputes between children’s social care and National Health Service (NHS) continuing healthcare. Niblett cited Contact’s evidence that 77% of parent carers who try to access social care find doing so difficult or very difficult, and argued for national eligibility criteria, disability-informed assessments and legislative reform alongside special educational needs and disabilities (SEND) reform. She quoted a parent as saying: “Our children are not breaking us; the fight to get them support is”.
+
+Jessica Asato focused on proposed reductions to Suffolk’s short-break provision. Helen Hayes supported national eligibility criteria, improved respite provision and specialist workforce training, and called for stronger NHS accountability. Julie Minns asked the Government to review the treatment of child trust funds in adult social-care financial assessments. Alex Brewer raised a case in which a child’s continuing-care mobility and seizure scores had been reduced despite no reduction in need. Opposition spokesperson Neil Shastri asked when the Government would respond to the Law Commission’s 40 recommendations and whether the short-break innovation fund would be reinstated. Minister Josh MacAlister said the response had been aligned with wider SEND reforms and would be published “very early in the new year”. He expressed reservations about national eligibility criteria, arguing that the broad section 17 duty could respond better to complex family circumstances, but committed to dedicated statutory guidance, stating: “the Government will commit to that in our response to the Law Commission”. He also referred to a new national professional-development programme for social workers, due to go live “in September next year”. The question was agreed to and the sitting was adjourned: “That this House has considered disabled children’s social care”.
