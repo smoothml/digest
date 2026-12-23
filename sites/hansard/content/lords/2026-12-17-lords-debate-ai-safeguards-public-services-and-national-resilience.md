@@ -1,0 +1,75 @@
++++
+date = "2026-12-17"
+draft = false
+title = "Lords Debate AI Safeguards, Public Services and National Resilience"
+tags = [
+    "artificialintelligence",
+    "environment",
+    "education",
+    "productivity",
+    "democracy",
+]
+atUri = "at://did:web:orderly.bot/site.standard.document/3n5cowy42ty2m"
++++
+
+## High-Level Summary
+The House of Lords considered questions on artificial intelligence in planning, wild bird populations, support for young people with language challenges, the Government’s 10-year plan and protections for bereaved families. It then debated artificial intelligence and national security, including the Government’s proposed safeguards, before considering the deployment of AI agents by public authorities. Members also debated economic productivity and the contribution of charities to national resilience and democracy, while paying tribute to House staff and retiring colleagues. The House agreed the AI agents and charities motions, approved two House of Lords Commission motions, received the Civil Aviation (Consumer Protection and Regulatory Reform) Bill from the Commons with amendments and adjourned at 5.47 pm.
+
+## Detailed Summary
+### AI-generated representations and planning decisions
+Lord Pitkeathley of Camden Town asked how the Government would address repeated or AI-generated planning representations without overlooking distinctive contributions. Baroness Taylor of Stevenage referred to guidance from the Planning Advisory Service and the Planning Inspectorate, and said that local authorities must consider representations made during the consultation period: “the local planning authority must consider all representations made within that period”. Lord Pitkeathley proposed using AI to group similar submissions, but the transcript records no specific Government commitment to test that use case. The Minister did report that early testing of a Plan Assist tool had reduced officer time by 58%.
+
+Further questions covered character limits, automated consultation analysis, benefits take-up, safeguards for human judgement and the availability of planning data. Baroness Taylor said that AI would assist rather than replace professional decision-makers: “it will never replace professional expertise”. A PlanAI pilot in greater Cambridge reduced the reported time for analysing consultation responses from 18.5 hours to approximately 16 minutes. No further decision or timetable was stated in the transcript.
+
+### Wild bird populations and environmental protection
+Baroness Teather asked about UK wild bird population trends following findings by the Office for Environmental Protection. Baroness Hayman of Ullock said that the official statistics predominantly showed long-term and recent declines, with nearly half of the 162 species covered declining since 1970 and in the latest five-year period, although some species were increasing. The Government referred to legally binding species and habitat targets, nearly 80,700 hectares of habitat created or restored since January 2023 and £60 million for species recovery.
+
+Members also raised invasive non-native species, muntjac deer, Natural England’s resourcing and future, environmental land management, urban habitats, domestic cats and avian influenza. Baroness Hayman said that possible changes to arm’s-length bodies were under discussion and described Natural England’s abolition as “watch this space”. She also said that vaccination against avian influenza was being piloted, with positive results so far. The transcript does not state a timetable for designating additional special protection areas.
+
+### Support for young people with language challenges and NEET policy
+Baroness Thornton asked how the not in education, employment or training (NEET) policy and the 10-year programme recommended by the Milburn review would support young people with speech, language and communication difficulties. Baroness Smith of Malvern referred to £1.8 billion for the Experts at Hand offer, including speech and language specialists, and to measures linking employment, skills and health support. She said that support would be extended into secondary education, with help for teachers to identify and support pupils earlier.
+
+Baroness Bull asked about the response to the special educational needs and disability consultation; Baroness Smith said that the response and legislation would be brought forward “after Christmas, as parliamentary time allows”. She also said that local authorities, integrated care boards and trusts should recruit at least one speech and language therapy advanced practitioner in each integrated care board area, agreed to work with the Royal College of Speech and Language Therapists and undertook to raise the issue of clinical guidance for developmental language disorder with health colleagues.
+
+### The Government’s 10-year plan
+Lord Robathan asked what measures would be included in the Government’s 10-year plan. Baroness Smith of Basildon said that the Prime Minister was due to make a statement in the House of Commons and that a detailed report had been published. She did not repeat the statement before the Recess, but committed to returning early in the new year to answer questions after Members had considered the report.
+
+Questions addressed poverty, possible reform or abolition of the House of Lords, transport fares, departmental spending and the timing of publication. Baroness Smith said that further proposals on reforming the House would be developed, consulted on and legislated for in the normal way. She described the report as “the beginning of a process, not the end of it”. No substantive decision on the plan was taken in the Lords during this exchange.
+
+### AI protections for bereaved families and online safety
+Baroness Finlay of Llandaff asked how bereaved families would be protected after images of a deceased child were used in posts connected with Meta’s Muse AI assistant. Baroness Lloyd of Effra said that the Government had written to Meta, asked it to review the incident urgently and had also written to the Information Commission about the relevant legal obligations. She confirmed separately that images of deceased people do not engage data protection law.
+
+Members called for stronger enforcement, a posthumous personality or image right, simpler reporting of deaths to platforms, action on open-weight models and wider changes to the Online Safety Act. The Minister said that the Government wanted “faster, stronger enforcement where platforms fail to protect children” and referred to an additional £20 million for Ofcom’s online safety funding. She said that the UK would use its forthcoming G20 presidency to advance international co-operation on AI safety, while agreeing to reflect on a suggestion to reconsider the treatment of deceased people’s data. The transcript records no commitment to legislate for a posthumous personality right or a timetable for an open-weight policy.
+
+### Tributes and end-of-year proceedings
+Lord Kennedy of Southwark thanked House staff and paid tribute to Tania Preece and Hazel Scott, who were retiring from House service. Baroness Williams of Trafford paid tribute to Godfried Poku and Alias Khan; Lord Goddard of Stockport to Kolawole Ajao and Carol Sutton; and the Earl of Kinnoull to Paul Thompson and Shaun Connor. The speakers also thanked colleagues working through the usual channels and other staff supporting the House.
+
+Lord Kennedy reported that 88 Bills had received First Reading, 31 had received Royal Assent, 64 debates had taken place in the Chamber and 28 in Grand Committee, and 185 statutory instruments had been approved. He said that Oral Questions would resume on 5 January and wished Members and staff a “very merry Christmas, a restful recess and a happy new year”.
+
+### House of Lords Commission motions
+The House considered two motions moved by the Senior Deputy Speaker. The first proposed making the Finance Committee and Services Committee sub-committees of the House of Lords Commission, to clarify delegation, responsibility and decision-making. Lord Ponsonby of Shulbrede said that the arrangement would allow the Commission to amend the sub-committees’ terms of reference more flexibly. The motion was agreed: “Motion agreed.”
+
+The second motion amended the Commission’s orders of reference to give the Select Committee power to appoint sub-committees and their chairs, co-opt members and exercise relevant powers in relation to sub-committees. That motion was also agreed.
+
+### Artificial intelligence: Commons Statement repeated in the Lords
+Baroness Twycross repeated a House of Commons Statement on the Government’s approach to artificial intelligence. It set out priorities of international co-operation, national resilience and British innovation, based on “human control, transparency, independent verification, and ensuring that AI is a force for good rather than harm”. Viscount Camrose and Lord Clement-Jones welcomed aspects of the approach but questioned the absence of an AI Bill, the voluntary nature of technical standards, access to the AI Security Institute, cyber preparedness, open-weight models, data-centre capacity and the timetable for further regulation.
+
+Baroness Twycross said that a cross-government rapid review of cyber defences was under way, with progress due to be published in February, and that the DWP reviews were continuing. She said that systems could not simply be switched off, and referred to the Cyber Security and Resilience Bill, the rapid review and specific DWP reviews as immediate measures. She could not answer all the detailed questions on open-weight models but said she would write further. She also said that the Government had a plan to migrate high-priority systems and services to post-quantum cryptography, and that the Government would report on legal liability in 2027.
+
+### Increasing deployment of AI agents by public authorities
+Lord Pitkeathley of Camden Town moved a motion on the increasing deployment of AI agents by the public and their potential effect on interactions with public authorities. He argued that agents could help people who found forms or written representations difficult, but could also produce “agentic flooding” and obscure a distinctive contribution among large numbers of submissions. Lord Knight of Weymouth, Lord Moraes, Lord Allan of Hallam, Baroness Gill, Viscount Stansgate, Lord Dixon of Jericho and Viscount Camrose discussed complaints, freedom of information requests, parliamentary representations, benefits claims, digital exclusion, accountability, open data and the risks of public authorities becoming dependent on private platforms. The arguments in favour focused on reducing administrative barriers and increasing access; concerns focused on inaccurate or duplicate submissions, legal liability, democratic participation and the capacity of public services.
+
+Baroness Lloyd of Effra said that the Prime Minister’s AI taskforce would shape the Government’s longer-term strategy and that the new government AI unit, ai.gov.uk, would lead adoption across the Civil Service, backed by £35 million. The Government Digital Service was assessing which services were most exposed to agentic demand, would begin trials of tools to make services “agent-ready” in 2027 and would assess answer quality, reliability, speed and user feedback. The Government’s starting position was that individuals remained responsible for actions they authorised an agent to take, while providers and public authorities retained their existing legal responsibilities. Baroness Lloyd said that alternative routes would be needed for people unable or unwilling to use AI, but did not expressly guarantee that a human route would always be available. The motion was agreed: “Motion agreed.”
+
+### Economic productivity
+Lord Redwood’s Question for Short Debate focused on public-sector productivity, which he said had not returned to 2019 levels after the pandemic. He argued for clearer service standards, better management and remuneration more closely linked to performance, citing delays in departmental correspondence and examples involving HS2, the Post Office and the Bank of England. Other Members discussed leadership, workforce culture, investment, skills, infrastructure, energy, regulation, health and social value. In his maiden speech, Lord Leunig linked productivity to poverty reduction, saying that “the only way really to eliminate child poverty and all forms of poverty is to have an effective, highly productive economy”.
+
+Responding for the Government, Lord Pitt-Watson said that productivity was difficult to measure, reported average annual growth of 1.8% since the start of the Parliament and outlined measures on skills, apprenticeships, investment, research and development, trade, infrastructure and public-service technology. He cited £10 billion of NHS technology investment, which he said could save £17 billion over the spending review period. The transcript records no formal decision.
+
+### Charities, national resilience and democracy
+Baroness Neate moved a motion on the role of local and national charities in supporting national resilience and democracy. She and other speakers, including Baroness Ashley of Lambeth in her maiden speech, Baroness Morgan of Drefelin, the Bishop of Winchester, Baroness Nargund, Baroness Gohir, Baroness Paul of Shepherd’s Bush and Baroness Barker, described charities’ trusted local relationships, specialist expertise, volunteering and contribution to democratic participation. They also raised financial fragility, short-term commissioning, threats to staff and volunteers, the loss of infrastructure organisations and the need to involve charities in resilience planning. Baroness Neate cited evidence that 82% of charities faced financial challenges and called for multi-year funding, support for an infrastructure review, gift aid reform and greater involvement of community groups.
+
+Baroness Twycross said that the Government supported a whole-society approach and confirmed support for the charity infrastructure review, while not committing in this debate to part-funding it. She referred to more than £2 million for the British Red Cross to strengthen voluntary-sector involvement in emergency planning and response, the Civil Society Council, the civil society covenant, the Be Ready campaign and the UK Resilience Forum’s voluntary, community and faith sector partnership forum. The Government’s 10-year plan described the voluntary, community and charitable sector as “equal partners”. The motion was agreed: “Motion agreed.”
+
+### Civil Aviation Bill and adjournment
+The Civil Aviation (Consumer Protection and Regulatory Reform) Bill [HL] was returned from the Commons agreed to with amendments: “The Bill was returned from the Commons agreed to with amendments.”. No further debate on the Bill is recorded in the transcript. The House then adjourned at 5.47 pm.
